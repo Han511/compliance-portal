@@ -1,0 +1,74 @@
+[
+  {
+    "id": "a-001",
+    "title": "Enable RDS encryption",
+    "owner": "Cloud Platform Team",
+    "priority": "critical",
+    "desc": "Highest risk item and strongest contributor to compliance score reduction.",
+    "completion": "Today",
+    "findingId": "f-001"
+  },
+  {
+    "id": "a-002",
+    "title": "Block public S3 access",
+    "owner": "Cloud Platform Team",
+    "priority": "critical",
+    "desc": "Apply bucket policy and block public ACLs to eliminate public exposure.",
+    "completion": "Today",
+    "findingId": "f-002"
+  },
+  {
+    "id": "a-003",
+    "title": "Enforce MFA on IAM users",
+    "owner": "Application Ops",
+    "priority": "high",
+    "desc": "Brings identity baseline back into policy and reduces account takeover risk.",
+    "completion": "24 hours",
+    "findingId": "f-003"
+  },
+  {
+    "id": "a-004",
+    "title": "Patch EKS node runtime",
+    "owner": "Application Ops",
+    "priority": "high",
+    "desc": "Roll nodes to containerd 1.7.14 to resolve runtime risk and patch lag.",
+    "completion": "24 hours",
+    "findingId": "f-004"
+  },
+  {
+    "id": "a-005",
+    "title": "Extend CloudTrail retention",
+    "owner": "Security Engineering",
+    "priority": "medium",
+    "desc": "Update S3 lifecycle policy to meet the 90-day audit log retention requirement.",
+    "completion": "2 days",
+    "findingId": "f-005"
+  },
+  {
+    "id": "a-006",
+    "title": "Restrict SSH access in security group",
+    "owner": "Cloud Platform Team",
+    "priority": "critical",
+    "desc": "Update inbound rules to restrict SSH access to trusted IP ranges only.",
+    "completion": "Today",
+    "findingId": "f-006"
+  },
+  {
+    "id": "a-007",
+    "title": "Refactor IAM role permissions",
+    "owner": "Security Engineering",
+    "priority": "high",
+    "desc": "Remove wildcard permissions and apply least privilege policy.",
+    "completion": "24 hours",
+    "findingId": "f-007"
+  },
+  {
+    "id": "a-008",
+    "title": "Encrypt EBS volume",
+    "owner": "Cloud Platform Team",
+    "priority": "medium",
+    "desc": "Create encrypted snapshot and migrate volume to encrypted storage.",
+    "completion": "2 days",
+    "findingId": "f-008"
+  }
+]

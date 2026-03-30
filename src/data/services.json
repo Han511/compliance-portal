@@ -1,0 +1,8 @@
+[
+  { "name": "AWS EC2", "score": 91, "status": "healthy" },
+  { "name": "S3 Buckets", "score": 62, "status": "warning" },
+  { "name": "IAM", "score": 88, "status": "healthy" },
+  { "name": "CloudTrail", "score": 100, "status": "healthy" },
+  { "name": "RDS", "score": 45, "status": "critical" },
+  { "name": "EKS", "score": 77, "status": "review" }
+]

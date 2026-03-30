@@ -1,0 +1,13 @@
+{
+  "framework": "SOC2",
+  "overall": 84,
+  "controlsPassing": 61,
+  "controlsTotal": 72,
+  "categories": [
+    { "name": "Access control", "score": 91, "color": "#16a34a" },
+    { "name": "Data protection", "score": 88, "color": "#2563eb" },
+    { "name": "Logging & audit", "score": 79, "color": "#d97706" },
+    { "name": "Vulnerability mgmt", "score": 71, "color": "#dc2626" },
+    { "name": "Change management", "score": 84, "color": "#9ca3af" }
+  ]
+}

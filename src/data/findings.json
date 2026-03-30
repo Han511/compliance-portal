@@ -1,0 +1,82 @@
+[
+  {
+    "id": "f-001",
+    "title": "RDS instance encryption disabled",
+    "desc": "Production database missing encryption at rest.",
+    "severity": "critical",
+    "status": "open",
+    "asset": "rds-prod-01",
+    "detectedAt": "2026-03-30T12:00:00.000Z",
+    "type": "drift"
+  },
+  {
+    "id": "f-002",
+    "title": "S3 bucket publicly accessible",
+    "desc": "Storage resource allows public network access outside policy.",
+    "severity": "critical",
+    "status": "open",
+    "asset": "s3-data-prod",
+    "detectedAt": "2026-03-30T09:00:00.000Z",
+    "type": "drift"
+  },
+  {
+    "id": "f-003",
+    "title": "MFA not enforced on 3 IAM users",
+    "desc": "Admin accounts missing second factor authentication.",
+    "severity": "high",
+    "status": "open",
+    "asset": "iam-global",
+    "detectedAt": "2026-03-29T14:00:00.000Z",
+    "type": "finding"
+  },
+  {
+    "id": "f-004",
+    "title": "EKS nodes running deprecated runtime",
+    "desc": "Security patch baseline is 22 days behind target.",
+    "severity": "high",
+    "status": "monitoring",
+    "asset": "eks-cluster-01",
+    "detectedAt": "2026-03-28T14:00:00.000Z",
+    "type": "finding"
+  },
+  {
+    "id": "f-005",
+    "title": "CloudTrail log retention below 90 days",
+    "desc": "Audit logs purged before compliance minimum retention period.",
+    "severity": "medium",
+    "status": "open",
+    "asset": "cloudtrail-prod",
+    "detectedAt": "2026-03-27T14:00:00.000Z",
+    "type": "drift"
+  },
+  {
+    "id": "f-006",
+    "title": "Security group allows unrestricted SSH access",
+    "desc": "Inbound rule permits 0.0.0.0/0 access on port 22.",
+    "severity": "critical",
+    "status": "open",
+    "asset": "sg-prod-web",
+    "detectedAt": "2026-03-30T10:00:00.000Z",
+    "type": "drift"
+  },
+  {
+    "id": "f-007",
+    "title": "IAM role has excessive permissions",
+    "desc": "Role includes wildcard (*) actions violating least privilege policy.",
+    "severity": "high",
+    "status": "open",
+    "asset": "iam-role-backend",
+    "detectedAt": "2026-03-30T08:00:00.000Z",
+    "type": "finding"
+  },
+  {
+    "id": "f-008",
+    "title": "Unencrypted EBS volume attached to instance",
+    "desc": "Storage volume is not encrypted at rest per compliance requirements.",
+    "severity": "medium",
+    "status": "open",
+    "asset": "ec2-prod-02",
+    "detectedAt": "2026-03-30T04:00:00.000Z",
+    "type": "drift"
+  }
+]
