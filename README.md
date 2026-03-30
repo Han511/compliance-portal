@@ -55,6 +55,9 @@ The goal is to simulate a realistic enterprise portal experience similar to Serv
 
 ---
 
+## Live website
+- you can access the portal here: https://compliance-portal-nine-roan.vercel.app/
+
 ## Run Locally
 
 ```bash
